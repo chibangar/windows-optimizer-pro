@@ -36,6 +36,9 @@
       "perMachine": true,
       "allowToChangeInstallationDirectory": true
     },
+    "portable": {
+      "artifactName": "${productName} Portable.${ext}"
+    },
     "files": [
       "dist/**/*",
       "main.js",
